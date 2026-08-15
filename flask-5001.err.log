@@ -1,0 +1,46 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5001
+Press CTRL+C to quit
+127.0.0.1 - - [01/Jun/2026 15:22:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 15:22:50] "GET / HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 15:22:50] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 15:22:50] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:22:50] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:23:03] "GET /campaign/new HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 15:23:03] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:23:03] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:23:31] "POST /campaign/new HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 15:23:31] "GET /campaign/process HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 15:23:31] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:23:31] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:24:16] "POST /campaign/run HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 15:24:16] "GET /campaign/2/review HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 15:24:16] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:24:16] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:25:10] "POST /campaign/2/send HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 15:25:10] "GET /campaign/2 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 15:25:10] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 15:25:10] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:17:53] "GET /campaign/2/review HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:17:55] "GET /campaign/process HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 17:17:55] "GET /campaign/new HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:17:56] "GET /campaign/new HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:17:57] "GET /dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:18:10] "GET /campaign/new HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:18:10] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:18:10] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:18:37] "POST /campaign/new HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 17:18:37] "GET /campaign/process HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:18:37] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:18:37] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:19:08] "POST /campaign/run HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 17:19:08] "GET /campaign/3/review HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:19:08] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:19:08] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:21:40] "POST /campaign/3/send HTTP/1.1" 302 -
+127.0.0.1 - - [01/Jun/2026 17:21:40] "GET /campaign/3 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:21:40] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:21:40] "GET /static/js/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:24:49] "GET /campaign/new HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jun/2026 17:24:49] "GET /static/css/main.css HTTP/1.1" 304 -
+127.0.0.1 - - [01/Jun/2026 17:24:49] "GET /static/js/main.js HTTP/1.1" 304 -
